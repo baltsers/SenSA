@@ -1,4 +1,4 @@
-# SenSA
+# SensA
 
 Project artifact for:
 
@@ -11,6 +11,7 @@ Project artifact for:
 
 ## Other papers using the same artifact
 
+- SensA: Sensitivity Analysis for Quantitative Change-impact Prediction
 - Quantitative Program Slicing: Separating Statements by Relevance
 
 This repository was created automatically. The contents under this
