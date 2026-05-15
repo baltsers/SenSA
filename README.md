@@ -1,6 +1,6 @@
 # SensA
 
-**Prioritizing Change Impacts via Semantic Dependence Quantification**
+**Quantitative Program Slicing: Separating Statements by Relevance**
 
 | | |
 |---|---|
@@ -8,10 +8,6 @@
 | Imported from | the publications page |
 | Tool | `pubs2github` |
 
-
-## Other papers sharing this artifact
-
-- Quantitative Program Slicing: Separating Statements by Relevance
 
 ---
 
